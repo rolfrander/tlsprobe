@@ -1,3 +1,3 @@
-module github.com/fremtind/private-a5051ut-tlsprobe
+module github.com/rolfrander/tlsprobe
 
 go 1.27
